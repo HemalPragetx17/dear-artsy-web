@@ -1,0 +1,139 @@
+.custom-table {
+  overflow-x: auto;
+}
+
+.custom-table > div:first-child {
+  box-shadow: none;
+  padding: 0;
+}
+
+.custom-table .sidebar-icon svg {
+  font-size: 20px !important;
+  object-fit: contain;
+}
+
+.custom-table table thead tr:first-child {
+  height: 50px !important;
+}
+
+.custom-table table tbody tr {
+  height: 60px;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.226);
+}
+
+.custom-table table tbody tr td {
+  white-space: nowrap !important;
+}
+
+.custom-table table tbody tr td.space-normal {
+  white-space: normal !important;
+}
+
+.custom-table table tbody tr td .user-row div {
+  gap: 5px;
+}
+
+.custom-table table tbody tr td .user-row div span:nth-child(2) {
+  font-size: 14px;
+  color: #9c9c9c;
+}
+
+.custom-table table tbody tr td .user-row div span:nth-child(1) {
+  font-weight: 500;
+}
+
+.custom-table table tbody tr td span {
+  font-size: 16px;
+}
+
+.custom-table table tbody tr td .drop-down-btn {
+  padding: 10px;
+  justify-content: flex-start;
+  gap: 5px;
+}
+
+.custom-table table tbody tr td .drop-down-btn[aria-expanded="true"] img {
+  transform: rotate(90deg);
+}
+
+.custom-table table tbody tr td .drop-down-btn svg {
+  min-width: 15px !important;
+  min-height: 15px !important;
+}
+
+.custom-table table tbody tr td .drop-down-btn img {
+  width: 6px;
+  transition: all 0.3s ease-in-out;
+  transform: rotate(-90deg);
+}
+
+.custom-table table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.custom-table table tbody .edit-icon path {
+  fill: chocolate;
+}
+
+.custom-table table tbody .chip span {
+  padding: 5px 10px;
+}
+
+.table-pagination .pagination-select {
+  width: 85px !important;
+  margin-left: 5px;
+  border-radius: 10px;
+  height: 40px !important;
+}
+
+.table-pagination .pagination-select button {
+  height: 20px !important;
+  padding: 2px;
+}
+
+.table-pagination .pagination-select button div {
+  padding-top: 0px;
+}
+
+.table-pagination .pagination-select button span {
+  text-align: center;
+}
+
+.drop-down-btn-li span {
+  display: flex !important;
+  align-items: center;
+  gap: 8px;
+  margin: 5px 0px;
+}
+
+@media only screen and (max-width: 1600px) {
+  .custom-table {
+    overflow-x: auto;
+  }
+
+  .custom-table::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  .custom-table::-webkit-scrollbar-thumb {
+    background-color: #dfdfdf;
+    border-radius: 10px;
+  }
+
+  .custom-table::-webkit-scrollbar-track {
+    background-color: transparent;
+  }
+
+  .custom-table::-webkit-scrollbar-thumb:hover {
+    background: #c2c2c2;
+  }
+}
+
+@media only screen and (max-width: 880px) {
+  .table-pagination {
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+  }
+}
